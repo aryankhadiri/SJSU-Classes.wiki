@@ -1,0 +1,2 @@
+Hello Dear Visitor, 
+It is 2019 and this is a folder which I have saved the work I have done in the classes in the university. It is for whoever which is seeking extra help in these classes later in the future and whoever is looking to see what I have worked on personally and what I have experienced. Have fun coding!.  
